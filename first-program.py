@@ -33,3 +33,16 @@ print(f"A média do aluno {nomeAluno} é: {media:.2f}")
 grausC = 30
 grausF = (( grausC * (9/5)) + 32)
 print(f"A temperatura em Fahrenheit: {grausF:.2f}")
+
+#calculo salario 
+
+nomeFuncionario = "Funcionario Teste" 
+salarioBase = 2300.00
+percentualBonus = 20
+
+bonus = salarioBase * (percentualBonus / 100)
+salarioFinal = salarioBase + bonus
+
+print(f"O percentual do bonus {percentualBonus}, o bonus é: {bonus:.2f}")
+print(f"O salário base é: {salarioBase:.2f}")
+print(f"O salário de {nomeFuncionario} é: {salarioFinal:.2f}")
